@@ -256,3 +256,6 @@ UNLOCK TABLES;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
 -- Dump completed on 2026-12-17 11:16:33
+-- Feature branch practice
+SELECT COUNT(*) AS total_customers
+FROM customer;
